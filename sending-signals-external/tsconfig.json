@@ -1,0 +1,50 @@
+{
+  // We use bundler to generate output. But we still need tsconfig to help do type checking and generate types.
+  "compilerOptions": {
+    "incremental": true,
+    "target": "esnext",
+    "jsx": "react-jsx",
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true,
+    "module": "preserve",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "inlineSources": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "strict": true,
+    "strictBindCallApply": true,
+    "strictNullChecks": true,
+    "noImplicitAny": true,
+    "noImplicitThis": false,
+    "noImplicitOverride": true,
+    "strictFunctionTypes": true,
+    "useUnknownInCatchVariables": true,
+    "skipLibCheck": true,
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["src/*"],
+      "@tests/*": ["tests/*"]
+    },
+    "emitDeclarationOnly": true,
+    "outDir": "./dist/types",
+    "declarationDir": "./dist/types",
+    "tsBuildInfoFile": "./dist/types/.tsbuildinfo",
+    "verbatimModuleSyntax": true,
+    "allowJs": true,
+    "removeComments": true
+  },
+  "include": [
+    "src",
+    "tests",
+    "e2e",
+    "*.ts",
+    "*.mjs",
+    ".*.mjs",
+    "*.cjs",
+    ".*.cjs"
+  ]
+}

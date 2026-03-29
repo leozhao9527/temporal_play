@@ -1,0 +1,91 @@
+node_modules
+__MACOSX
+.DS_Store
+dist
+target
+.nyc_output
+/bin
+/tmp
+coverage
+*-error.log
+*-debug.log
+.idea
+*-local.*
+log
+logs
+vendor
+
+# env file
+.env
+.env.*
+!.env.example
+
+/.next/
+/out/
+/.pnp
+.pnp.js
+*.pem
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# python
+.venv
+__pycache__
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+.ruff_cache
+.pytest_cache/
+
+# swift
+/.build
+# /Packages
+xcuserdata/
+DerivedData/
+.swiftpm/configuration/registries.json
+.swiftpm/xcode/package.xcworkspace/contents.xcworkspacedata
+.netrc
+
+# microsoft api-extractor
+temp
+
+# Local .terraform directories
+**/.terraform/*
+
+# .tfstate files
+*.tfstate
+*.tfstate.*
+
+# Crash log files
+crash.log
+crash.*.log
+
+# terraform
+*.tfvars
+*.tfvars.json
+
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+.terraform.tfstate.lock.info
+.terraformrc
+terraform.rc
+
+**/generated
+
+.pm2
+
+# nx
+.nx/cache
+.nx/workspace-data
+
+# tanstack
+.tanstack

@@ -1,0 +1,91 @@
+{
+  "$schema": "./node_modules/nx/schemas/nx-schema.json",
+  "useDaemonProcess": false,
+  "namedInputs": {
+    "sources": ["{projectRoot}/src/**/*"],
+    "tests": [
+      "{projectRoot}/**/*.{test,spec}.{ts,tsx,js,jsx}",
+      "{projectRoot}/test/**/*",
+      "{projectRoot}/tests/**/*",
+      "{projectRoot}/__tests__/**/*"
+    ],
+    "configs": [
+      "{projectRoot}/package.json",
+      "{projectRoot}/tsconfig*.json",
+      "{projectRoot}/*.config.*"
+    ],
+    "default": [
+      "sources",
+      "tests",
+      "configs",
+      "!{projectRoot}/dist/**",
+      "!{projectRoot}/build/**",
+      "!{projectRoot}/coverage/**",
+      "!{projectRoot}/.turbo/**",
+      "!{projectRoot}/.cache/**",
+      "!{projectRoot}/**/*.tsbuildinfo",
+      "!{projectRoot}/**/*.map"
+    ],
+    "production": [
+      "sources",
+      "configs",
+      "!{projectRoot}/**/*.{test,spec}.{ts,tsx,js,jsx}",
+      "!{projectRoot}/test/**",
+      "!{projectRoot}/tests/**",
+      "!{projectRoot}/__tests__/**",
+      "!{projectRoot}/dist/**",
+      "!{projectRoot}/build/**",
+      "!{projectRoot}/coverage/**",
+      "!{projectRoot}/.turbo/**",
+      "!{projectRoot}/.cache/**",
+      "!{projectRoot}/**/*.tsbuildinfo",
+      "!{projectRoot}/**/*.map"
+    ]
+  },
+  "targetDefaults": {
+    "build": {
+      "dependsOn": ["^build"],
+      "cache": true,
+      "inputs": ["production", "^production", "{workspaceRoot}/pnpm-lock.yaml"]
+    },
+    "build:src": {
+      "cache": true,
+      "dependsOn": ["^build:src"],
+      "inputs": ["production", "^production", "{workspaceRoot}/pnpm-lock.yaml"]
+    },
+    "dev": {
+      "cache": false,
+      "dependsOn": ["^dev"],
+      "continuous": true
+    },
+    "build:docs": {
+      "cache": true,
+      "inputs": ["production", "^production", "{workspaceRoot}/pnpm-lock.yaml"]
+    },
+    "test": {
+      "cache": true,
+      "inputs": ["default", "^default", "{workspaceRoot}/pnpm-lock.yaml"]
+    },
+    "eslint": {
+      "cache": true,
+      "inputs": ["default", "{workspaceRoot}/pnpm-lock.yaml"]
+    },
+    "typeCheck": {
+      "cache": true,
+      "inputs": ["default", "^default", "{workspaceRoot}/pnpm-lock.yaml"]
+    },
+    "vitest": {
+      "cache": true,
+      "inputs": ["default", "^default", "{workspaceRoot}/pnpm-lock.yaml"]
+    },
+    "format": {
+      "cache": true,
+      "inputs": ["default", "^default", "{workspaceRoot}/pnpm-lock.yaml"]
+    },
+    "test:e2e": {
+      "cache": true,
+      "inputs": ["default", "^default", "{workspaceRoot}/pnpm-lock.yaml"]
+    }
+  },
+  "analytics": false
+}

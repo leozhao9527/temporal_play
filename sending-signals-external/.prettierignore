@@ -1,0 +1,106 @@
+# =========================
+# Dependencies & caches
+# =========================
+node_modules/
+.pnpm-store/
+.yarn/
+.yarn-cache/
+.npm/
+.cache/
+.nx/
+.turbo/
+.vite/
+.parcel-cache/
+
+# =========================
+# Build outputs
+# =========================
+dist/
+build/
+out/
+coverage/
+.nyc_output/
+tmp/
+temp/
+.esbuild/
+.rollup.cache/
+
+# =========================
+# Generated files
+# =========================
+generated/
+__generated__/
+*.generated.*
+*.gen.*
+*.snap
+
+# =========================
+# Lock files (never format)
+# =========================
+pnpm-lock.yaml
+package-lock.json
+yarn.lock
+bun.lockb
+
+# =========================
+# Config & tooling outputs
+# =========================
+.env
+.env.*
+!.env.example
+!.env.template
+
+# =========================
+# Logs
+# =========================
+*.log
+*.debug.log
+*.error.log
+
+# =========================
+# Binary / non-text
+# =========================
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.svg
+*.ico
+*.pdf
+*.zip
+*.gz
+*.tar
+*.tgz
+*.7z
+*.woff
+*.woff2
+*.eot
+*.ttf
+*.otf
+
+# =========================
+# Mixed / special extensions
+# =========================
+*.min.*
+*.map
+*.bak
+*.tmp
+*.orig
+
+# Template outputs
+*.hbs
+*.njk
+*.ejs
+*.mustache
+
+
+# =========================
+# Editor / OS noise
+# =========================
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+*.swn
