@@ -1,7 +1,12 @@
 import { defineConfig } from 'tsdown';
 
 const baseConfig = {
-  entry: ['src/index.ts'],
+  entry: [
+    'src/client.ts',
+    'src/worker.ts',
+    'src/workflows/index.ts',
+    'src/signal-trigger.ts',
+  ],
   sourcemap: true,
   unbundle: true,
   alias: {

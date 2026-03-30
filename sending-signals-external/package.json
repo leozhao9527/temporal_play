@@ -20,7 +20,7 @@
     "tsdown": "tsdown --config tsdown.config.mjs",
     "tsdown:watch": "pnpm tsdown --watch",
     "build:src": "pnpm tsdown",
-    "nodemon": "wait-on dist/index.js && nodemon"
+    "nodemon": "wait-on dist/worker.js && nodemon"
   },
   "keywords": [],
   "author": "",
@@ -28,6 +28,10 @@
   "packageManager": "pnpm@10.15.1",
   "dependencies": {
     "@dotenvx/dotenvx": "^1.59.1",
+    "@temporalio/activity": "^1.15.0",
+    "@temporalio/client": "^1.15.0",
+    "@temporalio/worker": "^1.15.0",
+    "@temporalio/workflow": "^1.15.0",
     "dayjs": "^1.11.20",
     "lodash-es": "^4.17.23",
     "neverthrow": "^8.2.0",

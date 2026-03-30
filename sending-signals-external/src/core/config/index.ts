@@ -3,6 +3,9 @@ import { z } from 'zod';
 const configSchema = z.object({
   NODE_ENV: z.enum(['local', 'development', 'test', 'production']),
   LOGGER_LEVEL: z.enum(['debug', 'info', 'warn', 'error']).default('info'),
+  TEMPORAL_API_KEY: z.string(),
+  TEMPORAL_NAMESPACE: z.string(),
+  TEMPORAL_ADDRESS: z.string(),
 });
 
 export type Config = z.infer<typeof configSchema>;
